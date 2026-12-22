@@ -28,9 +28,11 @@
 <h2>Set the cupboard address and turn on booking</h2>
 <ol class="steps">
   <li>Open <span class="ui">Settings &amp; Permissions</span> &rarr; <strong>Cookie Cupboard</strong>.</li>
+  <li>Check the <strong>Time Zone</strong>. It starts as your phone's zone; change it if your troop is somewhere else.</li>
   <li>Enter the <strong>Cookie Cupboard Address</strong>. Families see it on their home screen with an <span class="ui">Open in Maps</span> button.</li>
   <li>Turn on <strong>Enable Cupboard Schedule Hours</strong> if you want families to book times.</li>
   <li>Choose how far ahead families must book or cancel (any time, or 2, 4, 12, 24, or 48 hours).</li>
+  <li>Leave <strong>Email Visit Reminders</strong> on if you want families emailed 24 hours before their time.</li>
   <li>Tap <span class="ui">Save</span>.</li>
 </ol>
 
@@ -40,17 +42,18 @@
   <li>Under <span class="ui">Add Hours</span>, pick the <strong>days</strong>, the <strong>Opens</strong> and <strong>Closes</strong> times, and <strong>how many weeks to repeat</strong>. A preview shows what will be created.</li>
   <li>Tap <span class="ui">Add Hours</span>.</li>
 </ol>
-<p>Each day becomes its own session that families book in <strong>15-minute</strong> times, one family per time. The database refuses a double booking and overlapping hours. Each session shows how many times are booked, and <span class="ui">Cancel Hours</span> cancels a day (which cancels the bookings inside it).</p>
-<p>Times use your phone's time zone.</p>
+<p>Each day becomes its own session that families book in <strong>15-minute</strong> times, one family per time. The database refuses a double booking and overlapping hours. Each session shows how many times are booked, and <span class="ui">Cancel Hours</span> cancels a day (which cancels the bookings inside it). The families who had booked a time that day get an email; if it can't be sent, the app tells you so you can let them know.</p>
+<p>Times use the troop's time zone from Settings. Families only see times nobody else has booked.</p>
 
 <h2>How family requests work</h2>
 <p>On each scout's card, families tap <span class="ui">Request or Return Cookies</span>. The form has <strong>Request</strong> and <strong>Return</strong> tabs. For a request they enter boxes and cases per cookie (it starts with whatever the scout is short on), plus an optional note. A return can't be more than the scout has at home. If booking is on, they pick a time in the same step. One visit can hold several requests and returns, for example a swap or two siblings.</p>
+<p>You get an email for each new request or return, with the cookies, the note, and the visit time. Families can send requests with no signal: they're sent, and you're emailed, at their next sync. A time picked offline is held on the phone and booked at sync; if someone else took it first, the family is asked to pick another.</p>
 
 <h3>What you do</h3>
 <p>Open <span class="ui">Requests &amp; Returns</span> from the dashboard. Sections: <strong>Waiting for a Decision</strong>, <strong>Approved</strong>, and <strong>Earlier</strong>.</p>
 <ol class="steps">
-  <li>Tap <span class="ui">Approve</span> or <span class="ui">Reject</span> on a new request.</li>
-  <li>For an approved one, tap <span class="ui">Give Cookies</span> (Cupboard ➔ Scout) or <span class="ui">Take Back Cookies</span> (Scout ➔ Cupboard). This opens the transfer form, where you enter what actually changed hands and collect signatures.</li>
+  <li>Tap <span class="ui">Approve</span> or <span class="ui">Reject</span> on a new request. Reject opens an optional <strong>Reason</strong> box that the family sees; tap <span class="ui">Reject Request</span> (or <span class="ui">Reject Return</span>) to confirm, or <span class="ui">Keep</span> to back out.</li>
+  <li>For an approved one, tap <span class="ui">Give Cookies</span> (Cupboard ➔ Scout) or <span class="ui">Take Back Cookies</span> (Scout ➔ Cupboard). This opens the transfer form already filled in with what the family asked for (full cases as cases). Change it to what actually changed hands and collect signatures.</li>
   <li>Back on the request, tap <span class="ui">Mark Fulfilled</span>.</li>
 </ol>
 <p>Families can cancel their own request while it's Requested or Approved.</p>
