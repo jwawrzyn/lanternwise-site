@@ -49,6 +49,7 @@
 <h2>Assign scouts to shifts</h2>
 <p>Each shift shows who's working it and how many spots remain. Tap <span class="ui">Assign Scout</span> on a shift and search for the scout by name. If a scout is over the round limit you're warned and can choose <span class="ui">Assign Anyway</span>. You can remove a worker at any time.</p>
 <p>Families sign up on their own phones. The list updates live as other families sign up, and the database stops two families taking the last spot: the second sees <em>Spot Just Taken</em>.</p>
+<p>With no signal, a new booth or a shift sign-up is held on the phone and sent at the next sync. Held booths show at the top of the list as <em>Not sent yet</em>; held sign-ups show <em>not confirmed yet</em>. If the server turns one down (the shift filled, sign-ups weren't open, or the scout is at the round limit), it says <em>didn't go through</em> with the reason, and you can remove it. Changing an existing booth still needs signal.</p>
 <p>The booth list has filters for <span class="ui">Upcoming</span> (the default), <span class="ui">Past</span> and <span class="ui">All</span>, plus <span class="ui">Open spots</span> to find shifts that still need people. Each booth card has <strong>Add to Calendar</strong> and <strong>Directions</strong> buttons for families and for you.</p>
 
 <h2>Run a booth: reconcile and finish</h2>
@@ -68,10 +69,11 @@
 <p>With <span class="ui">Families Can Start Reconciliation</span> turned on in Settings, the family of a scout on the shift can check out and return cookies, enter donations, count the cash, and tap <span class="ui">Submit Reconciliation</span>. You then enter the digital total, review the variance, and tap <span class="ui">Finalize Reconciliation</span>. If signatures are on, you countersign once for checkout, return, and cash. Until you finalize, the booth can't be finished. <span class="ui">Reopen Reconciliation</span> undoes it. After finalizing, families can no longer change the booth's stock, cash, or donations.</p>
 
 <h3>Online orders at a booth</h3>
-<p>If you've imported Digital Cookie orders for this booth (see <a href="/guide/cookie-manager/orders/">Orders and Digital Cookie</a>), a <em>Digital Cookie Orders</em> card shows the orders, boxes, card, and cash, with a button to use the card total as the booth's digital amount.</p>
+<p>If you've imported Digital Cookie orders for this booth (see <a href="/guide/cookie-manager/orders/">Orders and Digital Cookie</a>), a <em>Digital Cookie Orders</em> card shows the orders, boxes, card, and cash, with a button to use the card total as the booth's digital amount. It also lists the orders' donation boxes, with <span class="ui">Use N as Donation Count</span>. They aren't added automatically, since your donation count may already include them.</p>
 
 <h2>Booths that need wrapping up</h2>
 <p>A booth that's over but not finished gets flagged: a count on the dashboard, a banner and filter on the booth list, and a flag on the booth itself. Managers see troop and family booths separately. Finish or reopen them to clear the flag.</p>
+<p>For personal booths, the family also gets one email a day after the booth ends if it still isn't finished. Turn this off with <strong>Email Wrap-Up Reminders</strong> in Settings.</p>
 
       <div class="pager"><a href="/guide/cookie-manager/settings/">&larr; Settings and what they mean</a><a href="/guide/cookie-manager/personal-booths/">Personal booth requests &rarr;</a></div>
     </div>
